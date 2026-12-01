@@ -1,4 +1,4 @@
-# lab4-quiz# Lab 4 - Prompt Quizzer
+ Lab 4 - Prompt Quizzer
 
 This is a simple JavaScript quiz game that runs in the browser console.
 
